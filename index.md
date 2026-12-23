@@ -22,7 +22,7 @@ Extension of the Python interpreter that unifies Python and shell programming, a
 
 **Won first place at SPLASH/ISSTA Student Research Competition 2026 !**
 
-[[Extended Abstract]](https://dl.acm.org/doi/10.1145/3837729.3839570) [[Poster]](https://ridzz23.github.io/ridhis.github.io/SPLASH_2026_SRC_POSTER.pdf) **SPLASH/ISSTA SRC 2026**
+[[Extended Abstract]](https://dl.acm.org/doi/10.1145/3837729.3839570) [[Poster]](https://ridzz23.github.io/ridhis.github.io/SPLASH_2026_SRC_POSTER.pdf) [[Slides]](https://ridzz23.github.io/ridhis.github.io/PEPPER_SPLASH_SRC26_Slides.pdf) **SPLASH/ISSTA SRC 2026**
 
 ### Runtime Monitors
 
